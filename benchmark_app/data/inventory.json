@@ -1,0 +1,17 @@
+[
+  {
+    "sku": "PI5",
+    "name": "Raspberry Pi 5",
+    "unit_price": 80.0
+  },
+  {
+    "sku": "SERVO",
+    "name": "Micro Servo",
+    "unit_price": 7.5
+  },
+  {
+    "sku": "IMU",
+    "name": "IMU Sensor",
+    "unit_price": 18.0
+  }
+]
